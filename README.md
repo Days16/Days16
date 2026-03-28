@@ -3,7 +3,7 @@
 <!-- HEADER -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00FF88,100:0d1117&height=120&section=header"/>
 
-```
+```text
 ██████╗  █████╗ ██╗   ██╗███████╗ ██╗ ██████╗
 ██╔══██╗██╔══██╗╚██╗ ██╔╝██╔════╝███║██╔════╝
 ██║  ██║███████║ ╚████╔╝ ███████╗╚██║███████╗
@@ -29,7 +29,7 @@
 ```js
 const Days16 = {
   role:      ["Game Developer", "Web Developer"],
-  languages: ["JavaScript", "Java"],
+  languages: ["JavaScript", "TypeScript", "Java"],
   currently: "Building and learning 🔨",
   hobbies:   ["Coding", "Gaming", "Problem solving"],
 };
@@ -50,19 +50,16 @@ const Days16 = {
 **Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-**Frontend**
+**Tools, Platforms & Frameworks**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=electron&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
@@ -90,12 +87,21 @@ const Days16 = {
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>🏠 <a href="https://github.com/Days16/Apartamentos-Illa-pancha">Apartamentos-Illa-pancha</a></h3>
       <p>Vacation rental website for Apartamentos Illa Pancha. A full web project in JavaScript for managing and showcasing rental apartments.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
         <img src="https://img.shields.io/github/last-commit/Days16/Apartamentos-Illa-pancha?style=flat-square&color=00FF88&labelColor=0d1117"/>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>☑️ <a href="https://github.com/Days16/DarkList">DarkList</a></h3>
+      <p>A minimalist, dark-themed offline to-do list native application for Windows. Features an auto-updater and secure pin lock.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Electron-191970?style=flat-square&logo=electron&logoColor=white"/>
+        <img src="https://img.shields.io/github/last-commit/Days16/DarkList?style=flat-square&color=00FF88&labelColor=0d1117"/>
       </p>
     </td>
   </tr>
